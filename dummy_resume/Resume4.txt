@@ -1,0 +1,11 @@
+Resume 4
+Name: Candidate 4
+Career Objective: Dedicated Python Developer looking to build reliable backend services, automation scripts, and data-driven web applications using modern Python frameworks.
+Education: Bachelor of Computer Applications, City College of Computing (2023–2026) | Percentage: 84%
+Technical Skills: Python, Flask, Django, FastAPI, SQLite, PostgreSQL, REST API, JSON, Git, GitHub, Linux, Postman
+Projects:
+
+Task Management REST API: Engineered a secure backend service with FastAPI and PostgreSQL, implementing JSON data validation and automated endpoint testing via Postman.
+
+Automated Log Parser Utility: Created a Python CLI tool on Linux to parse server logs, detect anomalies, and generate daily summary reports.
+Certifications: Python Backend Development Bootcamp, Code Craft Academy

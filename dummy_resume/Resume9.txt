@@ -1,0 +1,11 @@
+Resume 9
+Name: Candidate 9
+Career Objective: Proactive Cloud Engineer eager to design, deploy, and maintain secure, fault-tolerant cloud infrastructure and automated serverless workloads.
+Education: Bachelor of Technology in Cloud Computing and Virtualization, Apex Technical Institute (2022–2026) | CGPA: 8.3/10
+Technical Skills: AWS, Azure, GCP, Linux, Windows, Python, Docker, SQL, Git, GitHub, JSON
+Projects:
+
+Highly Available Web Hosting Architecture: Deployed a multi-tier web application on AWS utilizing load balancing, auto-scaling groups, and managed relational databases.
+
+Cloud Cost Monitoring Script: Wrote a Python automation script interacting with Azure and GCP APIs to identify idle virtual machines and generate JSON usage alerts.
+Certifications: Cloud Foundations Associate, Global Cloud Institute

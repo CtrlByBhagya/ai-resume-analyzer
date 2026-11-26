@@ -1,0 +1,15 @@
+Job Description 10
+Job Title: DevOps Engineer
+Company Name: InfraFlow Systems
+Job Summary: InfraFlow Systems is hiring a Junior DevOps Engineer to automate build-and-release pipelines, manage containerized workloads, and enhance system reliability.
+Required Technical Skills: Linux, Docker, Kubernetes, Git, GitHub, GitLab, AWS, Python, Agile, Jira
+Preferred Skills: Windows, JSON
+Education: Bachelor's degree in Computer Engineering, Information Technology, or Systems Administration.
+Experience: 0–2 years
+Responsibilities:
+
+Build and maintain automated CI/CD pipelines using GitHub Actions and GitLab CI for rapid software delivery.
+
+Containerize applications with Docker and manage multi-container deployments on Kubernetes clusters hosted on AWS.
+
+Monitor Linux server health, troubleshoot deployment bottlenecks, and collaborate with development teams via Jira.

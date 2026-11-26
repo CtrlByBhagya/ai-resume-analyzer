@@ -1,0 +1,10 @@
+Resume 7
+Name: Candidate 7
+Career Objective: Analytical Backend Developer seeking to architect high-throughput APIs, optimize relational databases, and ensure secure server-side application logic.
+Education: Bachelor of Engineering in Computer Engineering, Central Institute of Technology (2022–2026) | CGPA: 8.5/10
+Technical Skills: JavaScript, Node.js, Express.js, PHP, MySQL, PostgreSQL, Redis, REST API, OAuth, JWT, Postman, Git
+Projects:
+
+Multi-Vendor Inventory Backend: Built scalable REST APIs using Node.js, Express.js, and PostgreSQL, integrating Redis caching to reduce database query latency by 40%.
+
+OAuth2 Authentication Microservice: Implemented secure user authorization flows with OAuth and JWT, thoroughly documented and tested using Postman.

@@ -1,0 +1,64 @@
+python
+java
+c
+c++
+c#
+javascript
+typescript
+html
+css
+bootstrap
+react
+angular
+vue
+node.js
+express.js
+flask
+django
+fastapi
+spring boot
+php
+sql
+mysql
+postgresql
+sqlite
+mongodb
+oracle
+redis
+git
+github
+gitlab
+docker
+kubernetes
+linux
+windows
+aws
+azure
+gcp
+numpy
+pandas
+matplotlib
+seaborn
+scikit-learn
+tensorflow
+keras
+pytorch
+opencv
+machine learning
+deep learning
+natural language processing
+nlp
+computer vision
+data analysis
+data visualization
+power bi
+tableau
+excel
+rest api
+json
+xml
+oauth
+jwt
+agile
+jira
+postman

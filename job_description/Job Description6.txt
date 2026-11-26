@@ -1,0 +1,15 @@
+Job Description 6
+Job Title: Frontend Developer
+Company Name: PixelForge Digital
+Job Summary: PixelForge Digital is looking for a creative Frontend Developer to craft fast, accessible, and visually compelling web interfaces across desktop and mobile devices.
+Required Technical Skills: HTML, CSS, JavaScript, TypeScript, Bootstrap, React, Angular, Vue, JSON, REST API, Git, GitLab
+Preferred Skills: Agile, Jira
+Education: Bachelor's degree in Computer Science, Web Design, or a related technical discipline.
+Experience: 0–1 years
+Responsibilities:
+
+Translate UI/UX wireframes into responsive, cross-browser web pages using HTML, CSS, Bootstrap, and modern JavaScript frameworks.
+
+Integrate frontend views with backend REST APIs and handle asynchronous JSON data efficiently.
+
+Optimize client-side rendering performance and collaborate via GitLab and Jira.

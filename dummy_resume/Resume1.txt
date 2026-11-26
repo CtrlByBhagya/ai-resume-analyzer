@@ -1,0 +1,10 @@
+Name: Candidate 1
+Career Objective: Aspiring Data Scientist seeking an entry-level role to apply statistical modeling, machine learning, and predictive analytics to solve complex business problems.
+Education: Bachelor of Technology in Computer Science and Engineering, State Institute of Technology (2022–2026) | CGPA: 8.7/10
+Technical Skills: Python, SQL, PostgreSQL, NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, Machine Learning, Data Analysis, Git, GitHub
+Projects:
+
+Customer Churn Prediction: Built a classification model using Scikit-learn and Pandas to predict telecom customer attrition with 86% accuracy, identifying key retention drivers.
+
+E-Commerce Recommendation Engine: Developed a collaborative filtering system in Python using user behavior logs stored in PostgreSQL.
+Certifications: Applied Data Science Specialization, Online Learning Academy

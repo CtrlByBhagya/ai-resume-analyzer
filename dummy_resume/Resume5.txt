@@ -1,0 +1,10 @@
+Resume 5
+Name: Candidate 5
+Career Objective: Versatile Full Stack Developer passionate about building responsive, end-to-end web applications with seamless user interfaces and scalable server architectures.
+Education: Bachelor of Technology in Information Technology, Eastern Technical University (2022–2026) | CGPA: 8.4/10
+Technical Skills: JavaScript, TypeScript, HTML, CSS, React, Node.js, Express.js, MongoDB, SQL, REST API, JWT, Git, GitHub
+Projects:
+
+Collaborative Study Portal: Built a full-stack web platform using React, Node.js, Express.js, and MongoDB featuring JWT authentication and real-time note sharing.
+
+Event Booking Web App: Designed a responsive frontend in TypeScript and CSS paired with a REST API backend for seat reservations and ticket tracking.

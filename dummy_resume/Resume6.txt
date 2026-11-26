@@ -1,0 +1,11 @@
+Resume 6
+Name: Candidate 6
+Career Objective: Creative Frontend Developer focused on crafting accessible, high-performance, and visually engaging user interfaces for modern web applications.
+Education: Bachelor of Science in Computer Science, Western State University (2023–2026) | GPA: 3.7/4.0
+Technical Skills: HTML, CSS, JavaScript, TypeScript, Bootstrap, React, Angular, Vue, JSON, REST API, Git, GitLab
+Projects:
+
+Personal Finance Tracker UI: Developed a single-page application using React, TypeScript, and Bootstrap with interactive expense charts and responsive mobile layouts.
+
+Weather Forecast Web Dashboard: Built a dynamic frontend in Vue that consumes external JSON weather APIs and caches recent city searches locally.
+Certifications: Modern Frontend Web Architecture, Web Dev Guild

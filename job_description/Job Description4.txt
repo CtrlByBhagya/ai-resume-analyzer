@@ -1,0 +1,15 @@
+Job Description 4
+Job Title: Python Developer
+Company Name: CodePulse Systems
+Job Summary: CodePulse Systems needs a Python Developer to build scalable backend services, data processing workflows, and automated internal tools for enterprise clients.
+Required Technical Skills: Python, Flask, Django, FastAPI, PostgreSQL, SQLite, REST API, JSON, Git, GitHub, Linux, Postman
+Preferred Skills: Docker, Redis
+Education: Bachelor's degree in Computer Science, Information Technology, or Computer Applications.
+Experience: 0–2 years
+Responsibilities:
+
+Design and implement modular RESTful APIs and web services using FastAPI, Flask, or Django.
+
+Write clean, maintainable Python scripts for data ingestion, automation, and backend business logic.
+
+Test API endpoints with Postman and maintain version-controlled codebases using Git and GitHub.

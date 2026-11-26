@@ -1,0 +1,10 @@
+Resume 3
+Name: Candidate 3
+Career Objective: Motivated Machine Learning Engineer aiming to design, train, and deploy scalable deep learning and computer vision solutions in production environments.
+Education: Bachelor of Engineering in Artificial Intelligence and Data Science, Metro Engineering College (2022–2026) | CGPA: 8.9/10
+Technical Skills: Python, C++, TensorFlow, Keras, PyTorch, OpenCV, Deep Learning, Computer Vision, Natural Language Processing, NLP, Docker, Linux, Git
+Projects:
+
+Real-Time Defect Detection System: Trained a convolutional neural network using PyTorch and OpenCV to detect manufacturing defects on assembly lines at 30 FPS.
+
+Sentiment Classification API: Fine-tuned an NLP transformer model in TensorFlow to classify product reviews and containerized the inference service using Docker.
