@@ -1,0 +1,15 @@
+Job Description 2
+Job Title: Associate Data Analyst
+Company Name: InsightSphere Analytics
+Job Summary: InsightSphere Analytics is looking for an Associate Data Analyst to transform complex operational data into clear reports and interactive dashboards that guide business strategy.
+Required Technical Skills: SQL, MySQL, Excel, Python, Pandas, Data Analysis, Data Visualization, Power BI, Tableau
+Preferred Skills: NumPy, Git
+Education: Bachelor's degree in Data Analytics, Computer Applications, Mathematics, or Engineering.
+Experience: 0–1 years
+Responsibilities:
+
+Extract, clean, and reconcile business data from relational databases using SQL and Excel.
+
+Design and maintain interactive KPI dashboards in Power BI and Tableau to monitor sales and operational trends.
+
+Collaborate with business teams to define reporting requirements and deliver actionable data insights.

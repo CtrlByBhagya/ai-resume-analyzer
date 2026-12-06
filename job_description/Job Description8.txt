@@ -1,0 +1,15 @@
+Job Description 8
+Job Title: Java Developer
+Company Name: ApexEnterprise Softwares
+Job Summary: ApexEnterprise Softwares seeks a Java Developer to develop robust enterprise microservices, maintain core business applications, and integrate relational databases.
+Required Technical Skills: Java, C, SQL, Oracle, MySQL, Spring Boot, REST API, JSON, XML, Git, Agile, Jira
+Preferred Skills: Linux, Postman
+Education: Bachelor's degree in Computer Science, Engineering, or Information Technology.
+Experience: 0–2 years
+Responsibilities:
+
+Develop and maintain enterprise backend applications and microservices using Java and Spring Boot.
+
+Write optimized SQL queries and stored procedures for Oracle and MySQL databases.
+
+Support JSON and XML data exchanges while tracking sprint deliverables in Jira under Agile methodologies.

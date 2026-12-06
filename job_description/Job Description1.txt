@@ -1,0 +1,15 @@
+Job Description 1
+Job Title: Junior Data Scientist
+Company Name: DataCore Technologies
+Job Summary: We are seeking a Junior Data Scientist to build predictive models, uncover hidden patterns in large datasets, and support data-driven product decisions across cross-functional teams.
+Required Technical Skills: Python, SQL, PostgreSQL, NumPy, Pandas, Matplotlib, Seaborn, Scikit-learn, Machine Learning, Data Analysis, Git, GitHub
+Preferred Skills: Natural Language Processing, NLP, TensorFlow
+Education: Bachelor's degree in Computer Science, Data Science, Statistics, or a related quantitative field.
+Experience: 0–2 years
+Responsibilities:
+
+Clean, preprocess, and analyze structured and unstructured datasets using Python and SQL.
+
+Develop, validate, and optimize machine learning models for classification, forecasting, and customer segmentation.
+
+Visualize statistical findings and model performance metrics using Matplotlib and Seaborn for stakeholder reviews.

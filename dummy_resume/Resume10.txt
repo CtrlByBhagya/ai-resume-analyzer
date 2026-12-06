@@ -1,0 +1,11 @@
+Resume 10
+Name: Candidate 10
+Career Objective: Automation-focused DevOps Engineer seeking to streamline software delivery through CI/CD pipelines, container orchestration, and infrastructure reliability.
+Education: Bachelor of Engineering in Information Technology, Meridian Institute of Engineering (2022–2026) | CGPA: 8.5/10
+Technical Skills: Linux, Docker, Kubernetes, Git, GitHub, GitLab, AWS, Python, Agile, Jira
+Projects:
+
+Automated CI/CD Deployment Pipeline: Configured GitLab CI pipelines to automatically test, containerize with Docker, and deploy microservices onto a Kubernetes cluster.
+
+Containerized Monitoring Stack: Deployed an application health-monitoring setup on AWS EC2 Linux instances using Docker Compose and automated Python health checks.
+Certifications: Container Orchestration and DevOps Practices, Cloud Native Academy

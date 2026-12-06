@@ -1,0 +1,15 @@
+Job Description 5
+Job Title: Full Stack Developer
+Company Name: TechNova Solutions
+Job Summary: TechNova Solutions is seeking a Full Stack Developer to build modern, responsive web applications from database architecture to interactive user interfaces.
+Required Technical Skills: JavaScript, TypeScript, HTML, CSS, React, Node.js, Express.js, MongoDB, SQL, REST API, JWT, Git, GitHub
+Preferred Skills: Bootstrap, Docker
+Education: Bachelor's degree in Computer Science, Software Engineering, or Information Technology.
+Experience: 0–2 years
+Responsibilities:
+
+Develop responsive frontend components using React, TypeScript, HTML, and CSS.
+
+Build secure server-side APIs with Node.js and Express.js, implementing JWT authentication and MongoDB or SQL storage.
+
+Participate in end-to-end feature development, debugging, and code reviews in an Agile environment.

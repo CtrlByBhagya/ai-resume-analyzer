@@ -1,0 +1,11 @@
+Resume 2
+Name: Candidate 2
+Career Objective: Detail-oriented Data Analyst eager to transform raw datasets into actionable business insights through data visualization, querying, and statistical reporting.
+Education: Bachelor of Science in Data Analytics, National University of Science (2023–2026) | GPA: 3.8/4.0
+Technical Skills: SQL, MySQL, Excel, Python, Pandas, NumPy, Data Analysis, Data Visualization, Power BI, Tableau, Git
+Projects:
+
+Retail Sales Performance Dashboard: Cleaned 50,000+ transaction records using SQL and Python, building interactive KPI dashboards in Power BI to track regional revenue growth.
+
+Supply Chain Delay Analysis: Analyzed logistics bottlenecks using Excel and Tableau, recommending inventory adjustments that reduced simulated fulfillment delays by 14%.
+Certifications: Data Analytics Professional Certificate, Tech Skills Institute

@@ -1,0 +1,11 @@
+Resume 8
+Name: Candidate 8
+Career Objective: Results-driven Java Developer aiming to contribute to enterprise software engineering using object-oriented design, Spring Boot, and relational databases.
+Education: Bachelor of Technology in Computer Science, Northern Engineering Academy (2022–2026) | CGPA: 8.6/10
+Technical Skills: Java, C, SQL, Oracle, MySQL, Spring Boot, REST API, JSON, XML, Git, Jira, Agile
+Projects:
+
+Banking Ledger Management System: Developed a modular backend application using Java, Spring Boot, and Oracle Database to process account transfers and transaction histories.
+
+Library Catalog Service: Created a Spring Boot REST API supporting JSON and XML payloads, managed using Agile sprints and Jira task tracking.
+Certifications: Enterprise Java and Spring Boot Fundamentals, Software Engineering Forum

@@ -1,0 +1,15 @@
+Job Description 7
+Job Title: Backend Developer
+Company Name: CoreStack Networks
+Job Summary: CoreStack Networks is hiring a Backend Developer to architect reliable server-side logic, optimize database queries, and secure high-traffic web APIs.
+Required Technical Skills: JavaScript, Node.js, Express.js, PHP, MySQL, PostgreSQL, Redis, REST API, OAuth, JWT, Postman, Git
+Preferred Skills: Linux, Docker
+Education: B.Tech, B.E., or B.Sc. in Computer Science or Information Technology.
+Experience: 0–2 years
+Responsibilities:
+
+Build and maintain scalable backend APIs using Node.js, Express.js, and PHP.
+
+Design relational schemas in MySQL and PostgreSQL while implementing Redis caching to improve response times.
+
+Implement OAuth and JWT security protocols and validate endpoints using Postman.

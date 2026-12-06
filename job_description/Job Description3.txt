@@ -1,0 +1,15 @@
+Job Description 3
+Job Title: Machine Learning Engineer
+Company Name: NextGen Labs
+Job Summary: NextGen Labs is hiring a Machine Learning Engineer to design, train, and optimize deep learning and computer vision pipelines for intelligent automation products.
+Required Technical Skills: Python, C++, TensorFlow, Keras, PyTorch, OpenCV, Deep Learning, Computer Vision, Natural Language Processing, NLP, Linux, Git
+Preferred Skills: Docker, AWS
+Education: B.Tech or B.E. in Artificial Intelligence, Computer Science, or Electronics Engineering.
+Experience: 0–2 years
+Responsibilities:
+
+Train, evaluate, and fine-tune deep neural networks for image processing and text classification tasks.
+
+Optimize computer vision inference pipelines using OpenCV and PyTorch on Linux environments.
+
+Package trained machine learning models and collaborate with software engineers for seamless production integration.

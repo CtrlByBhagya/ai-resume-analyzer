@@ -1,0 +1,15 @@
+Job Description 9
+Job Title: Cloud Engineer
+Company Name: CloudVista Technologies
+Job Summary: CloudVista Technologies is seeking an Associate Cloud Engineer to provision, monitor, and secure scalable cloud infrastructure across multi-cloud environments.
+Required Technical Skills: AWS, Azure, GCP, Linux, Windows, Python, Docker, SQL, Git, GitHub, JSON
+Preferred Skills: Kubernetes, REST API
+Education: Bachelor's degree in Cloud Computing, Computer Science, or Information Technology.
+Experience: 0–2 years
+Responsibilities:
+
+Configure and manage virtual machines, storage, networking, and IAM policies across AWS, Azure, and GCP.
+
+Automate routine cloud provisioning and resource monitoring tasks using Python scripts and JSON templates.
+
+Administer Linux and Windows cloud servers to ensure high availability and security compliance.
