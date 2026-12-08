@@ -4,6 +4,8 @@ from .similarity import similarity_score
 
 def run_analysis(resume_file, job_description):
     resume_text = extract_text(resume_file)
+    if not resume_text.strip():
+        return None
 
     resume_skills = extract_skills(resume_text)
     job_skills = extract_skills(job_description)

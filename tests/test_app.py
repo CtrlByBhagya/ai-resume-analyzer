@@ -31,3 +31,11 @@ def test_valid_upload_reaches_results(): # tests a valid upload request
     })
 
     assert response.status_code == 200 # http status code 200 means the request was succesfully processed.
+
+def test_unreadable_file_shows_error():
+    response = post({
+        "resume":(io.BytesIO(b"not a pdf"), "resume.pdf"),
+        "job_description": "python"
+    })
+
+    assert b"Could not read any text" in response.data

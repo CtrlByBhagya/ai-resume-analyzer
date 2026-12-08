@@ -34,6 +34,12 @@ def analyze():
     # the analyzer processes the two passing arguments and returns a dictionary in result
     result = run_analysis(resume, job_description)
 
+    if result is None:
+        return render_template(
+            "index.html",
+            error="Could not read any text from this file. Please upload a text-based PDF or a DOCX."
+        )
+
     # render_template() tells flask to:
     # 1. find the results.html inside the templates folder.
     # 2. pass the python variable result into that HTML template.
