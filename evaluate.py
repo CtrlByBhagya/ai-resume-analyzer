@@ -32,7 +32,7 @@ for file in job_files:
     with open(file, "r", encoding="utf-8", errors="ignore") as f:
         job_texts.append(f.read())
 
-
+matched_scores = []
 # compare each resume with its corresponding job description
 for i,(resume,job) in enumerate(zip(resume_texts,job_texts),1):
 
@@ -46,6 +46,7 @@ for i,(resume,job) in enumerate(zip(resume_texts,job_texts),1):
 
     # calculate similarity score
     score = similarity_score(resume, job)
+    matched_scores.append(score)
 
 
     # display evaluation results
@@ -55,6 +56,7 @@ for i,(resume,job) in enumerate(zip(resume_texts,job_texts),1):
     print(f"Skills Found:{sorted(matched_skills)}")
     print(f"Missing Skills:{sorted(missing_skills)}")
 
+mismatched_scores = []
 # evaluate mismatched resume and job description pairs
 print("\n========== MISMATCHED PAIRS ==========")
 
@@ -69,7 +71,17 @@ for i, resume in enumerate(resume_texts):
 
     matched_skills = resume_skills & job_skills
     score = similarity_score(resume, job)
+    mismatched_scores.append(score)
 
     print(f"\nPair{i+1}")
     print(f"Similarity Score:{round(score * 100)}%")
     print(f"Matched Skills:{len(matched_skills)} of {len(job_skills)} job skills")
+
+# calculate average similarity scores
+matched_average = sum(matched_scores) / len(matched_scores)
+mismatched_average = sum(mismatched_scores) / len(mismatched_scores)
+
+# display average results
+print("\n========== EVALUATION SUMMARY ==========")
+print(f"Matched pairs average: {matched_average * 100:.2f}%")
+print(f"Mismatched pairs average: {mismatched_average * 100:.2f}%")
