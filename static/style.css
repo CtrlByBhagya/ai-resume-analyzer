@@ -117,3 +117,61 @@ input[type="file"]::file-selector-button:hover{
     padding:12px;
     border-radius: 8px;
 }
+
+/* Results page styling */
+
+/* Style the score section */
+.score-card {
+    text-align: center;
+}
+
+/* Make the similarity percentage prominent */
+.score-value {
+    font-size: 42px;
+    font-weight: bold;
+    color: rgb(109,40,217);
+}
+
+/* Background track of the score bar */
+.score-track {
+    width: 100%;
+    height: 14px;
+    background-color: rgb(237,233,254);
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* Coloured portion representing the score */
+.score-fill {
+    height: 100%;
+    background-color: rgb(109,40,217);
+    border-radius: 10px;
+}
+
+/* Arrange skill tags in rows */
+.skill-list {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* Common styling for all skill tags */
+.skill-tag {
+    display: inline-block;
+    padding: 8px 14px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+/* Green tags for matched skills */
+.matched-tag {
+    color: rgb(22,101,52);
+    background-color: rgb(220,252,231);
+}
+
+/* Red tags for missing skills */
+.missing-tag {
+    color: rgb(153,27,27);
+    background-color: rgb(254,226,226);
+}

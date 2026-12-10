@@ -11,38 +11,46 @@
     <body>
         <main>
             <h1>Resume Analysis Results</h1>
-            <section>
+            <section class="score-card">
                 <h2>Match Score</h2>
 
                 <!--look for the variable named result that flask passed to this template-->
                 <!--it access its score value and display that value in the HTML-->
-                <p>{{result.score}}%</p>
+                <p class="score-value">{{result.score}}%</p>
+
+                <!-- Background of the score bar -->
+                <div class="score-track">
+
+                    <!-- Fill the bar according to the similarity score -->
+                    <div class="score-fill" style="width: {{result.score}}%;"></div>
+
+                </div>
             </section>
 
             <section>
                 <h2>Matched Skills</h2>
 
                 <!--jinja2 for loops-->
-                <ul>
+                <div class="skill-list">
                     {% for skill in result.matched %}
-                        <li>{{skill}}</li>
+                        <span class="skill-tag matched-tag">{{skill}}</span>
                     {% else %}
-                        <li>No matching skills found.</li>
+                        <p>No matching skills found.</p>
                     {% endfor %}
-                </ul>
+                </div>
 
             </section>
 
             <section>
                 <h2>Missing Skills</h2>
 
-                <ul>
+                <div class="skill-list">
                     {% for skill in result.missing %}
-                        <li>{{skill}}</li>
+                        <span class="skill-tag missing-tag">{{skill}}</span>
                     {% else %}
-                        <li>No missing skills found.</li>
+                        <p>No missing skills found.</p>
                     {% endfor %}
-                </ul>
+                </div>
             </section>
 
         <a href="{{url_for('home')}}">Analyze another resume</a>
