@@ -73,42 +73,6 @@ input[type="file"]::file-selector-button:hover{
     transition: background-color 0.3s ease;
 }
 
-.success-card{
-    max-width: 550px;
-    margin: 80px auto;
-    padding: 40px;
-    text-align: center;
-}
-
-.success-icon{
-    width: 70px;
-    height: 70px;
-    margin: 0 auto 20px;
-    background-color: rgb(237,233,254);
-    color: rgb(109,40,217);
-    border-radius: 50%;
-    font-size: 40px;
-    font-weight: bold;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-}
-
-.success-card a{
-    display: inline-block;
-    margin-top: 20px;
-    background-color: rgb(109,40,217);
-    color: white;
-    padding: 12px 24px;
-    border-radius: 8px;
-    text-decoration: none;
-    font-size: 16px;
-    transition: background-color 0.3s ease;
-}
-
-.success-card a:hover{
-    background-color: rgb(91,33,182);
-}
 
 .error{
     color: rgb(185,28,28);

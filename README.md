@@ -43,8 +43,7 @@ ai-resume-analyzer/
 │   └── style.css
 ├── templates/
 │   ├── index.html
-│   ├── results.html
-│   └── success.html
+│   └── results.html
 ├── tests/
 │   ├── test_app.py
 │   ├── test_similarity.py
