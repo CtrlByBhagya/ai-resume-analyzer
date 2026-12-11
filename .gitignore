@@ -13,4 +13,6 @@ __pycache__/
 .vscode/
 #testing file and folder
 test_files/
-test_extract.py
+/test_extract.py
+# Local demo generation script
+/generate_demo_resumes.py
